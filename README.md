@@ -1,6 +1,6 @@
 #  UPC Recognition Enhancement
 
-An AI-driven project focused on optimizing the speed, accuracy, and responsiveness of conversational AI when interpreting UPC (Universal Product Code) images.
+A project focused on optimizing the speed, accuracy, and responsiveness of conversational AI when interpreting UPC (Universal Product Code) images.
 
 ## 📌 Project Overview
 The **Purchs** project addresses current bottlenecks in conversational AI systems regarding image processing. By refining image recognition algorithms, this project aims to eliminate delays and inaccuracies in UPC interpretation, ensuring a seamless user experience.
